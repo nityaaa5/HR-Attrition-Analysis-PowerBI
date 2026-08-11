@@ -63,7 +63,7 @@ Comparison of attrition across different job roles within the organization.
 
 ## 🖼️ Dashboard Preview
 
-![HR Attrition Dashboard](screenshots/HR-Dashboard.png)
+![HR Attrition Dashboard](HR-Dashboard.png)
 
 ## 📁 Repository Contents
 
